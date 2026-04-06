@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic-settings>=2.2
+pymongo>=4.7
+python-dotenv>=1.0
+loguru>=0.7
